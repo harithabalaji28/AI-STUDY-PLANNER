@@ -169,6 +169,23 @@ st.markdown(
         color: #16324F !important;
     }
 
+    /* Make every Streamlit widget label clearly visible */
+    [data-testid="stWidgetLabel"],
+    [data-testid="stWidgetLabel"] p,
+    .stTextInput label,
+    .stNumberInput label,
+    .stTextArea label,
+    .stSelectbox label,
+    .stDateInput label,
+    .stTimeInput label,
+    .stCheckbox label,
+    .stRadio label,
+    .stMultiSelect label {
+        color: #16324F !important;
+        font-weight: 600 !important;
+        opacity: 1 !important;
+    }
+
     .stButton button,
     .stDownloadButton button {
         border-radius: 10px;
