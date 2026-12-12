@@ -94,3 +94,4 @@ def calculate_study_streak(history):
         today
         if today in study_dates
         else today - timedelta(days=1)
+    )
